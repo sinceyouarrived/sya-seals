@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-12",
+  "sealCommitmentHash": "cf6c537bc6b7e22227b6634f8ed7557dc268b83b317ec44f153715983945f44d",
+  "committedAt": "2026-12-10T03:00:29.176Z",
+  "page": "https://sinceyouarrived.world/taken/agents",
+  "purpose": "Third-party-witnessed timestamp for the seal commitment. Cleartext withheld until a public return is found; recomputed SHA-256 of the revealed cleartext must match the hash above."
+}
